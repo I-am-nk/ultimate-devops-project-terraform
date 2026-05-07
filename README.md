@@ -1,4 +1,4 @@
-# 🚀 Creating EKS, VPC & Remote Backend Resources on AWS using Terraform
+#  Creating EKS, VPC & Remote Backend Resources on AWS using Terraform
 
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-5C4EE5?logo=terraform&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?logo=amazon-aws&logoColor=white)
